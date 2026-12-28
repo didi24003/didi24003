@@ -1,6 +1,8 @@
 # Diana Bachynska 🧑‍💻
 
-<h3 align="center">AI ENGINEER · COMPUTER ENGINEER · MSc in Artificial Intelligence</h3>
+<p align="center">
+  <sub>🧑‍💻 AI ENGINEER · COMPUTER ENGINEER · MSc in Artificial Intelligence</sub>
+</p>
 
 <p align="center">
   <b>Building intelligent solutions for real-world problems.</b><br/>
