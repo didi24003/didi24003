@@ -54,7 +54,7 @@ I combine a background in Computer Engineering (UPV) with a Master's Degree in A
     </td>
     <td width="50%" valign="top">
       <h3>🔎 <a href="https://github.com/didi24003/SAR">Information Retrieval</a></h3>
-      Document indexing, search engine implementation & efficient text retrieval in Python.
+      End-to-end search engine in Python with a web crawler, document indexer & query searcher.
     </td>
   </tr>
   <tr>
