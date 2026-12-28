@@ -60,7 +60,7 @@ I combine a background in Computer Engineering (UPV) with a Master's Degree in A
   <tr>
     <td width="50%" valign="top">
       <h3>👁️ <a href="https://github.com/didi24003/PER">Perception</a></h3>
-      Computer vision, pattern recognition & image classification experiments in Jupyter Notebook.
+      Classification, ensembles & hyperparameter tuning in Jupyter Notebook.
     </td>
     <td width="50%" valign="top">
       <h3>🧠 <a href="https://github.com/didi24003/Intelligent-Systems-">Intelligent Systems</a></h3>
