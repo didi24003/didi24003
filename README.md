@@ -36,40 +36,41 @@ I combine a background in Computer Engineering (UPV) with a Master's Degree in A
 
 ### 🚀 SELECTED PROJECTS
 
-<p align="center">
-  <a href="https://github.com/didi24003/TOP">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=didi24003&repo=TOP&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/didi24003/Agentes-inteligentes">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=didi24003&repo=Agentes-inteligentes&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/didi24003/SAR">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=didi24003&repo=SAR&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/didi24003/CMC">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=didi24003&repo=CMC&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/didi24003/PER">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=didi24003&repo=PER&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/didi24003/Intelligent-Systems">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=didi24003&repo=Intelligent-Systems&theme=tokyonight&hide_border=true" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚙️ <a href="https://github.com/didi24003/TOP">Optimization Techniques</a></h3>
+      Optimization methods and algorithmic approaches.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 <a href="https://github.com/didi24003/Agentes-inteligentes">Intelligent Agents</a></h3>
+      Projects and experiments in intelligent agent systems.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔎 <a href="https://github.com/didi24003/SAR">Information Retrieval</a></h3>
+      Information storage and retrieval systems.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧮 <a href="https://github.com/didi24003/CMC">Computability & Complexity</a></h3>
+      Concepts and exercises in computation theory.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>👁️ <a href="https://github.com/didi24003/PER">Perception</a></h3>
+      Experiments related to computational perception.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com/didi24003/Intelligent-Systems-">Intelligent Systems</a></h3>
+      Google Colab experiments on intelligent systems.
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <a href="https://github.com/didi24003?tab=repositories">View all repositories →</a>
+  <a href="https://github.com/didi24003?tab=repositories">Explore all repositories →</a>
 </p>
 
 ---
-
-### 📊 GITHUB ACTIVITY
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=didi24003&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=didi24003&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <sub>Always learning, building and experimenting.</sub>
-</p>
