@@ -39,7 +39,7 @@ I combine a background in Computer Engineering (UPV) with a Master's Degree in A
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/didi24003/TFM_Neuro_Symbolic">Neuro-Symbolic EEG (TFM)</a></h3>
+      <h3>🎓 <a href="https://github.com/didi24003/TFM_Neuro_Symbolic">Neuro-Symbolic EEG (TFM)</a></h3>
       Neuro-symbolic learning for EEG/BCI using EEGNet, TorchEEG & logic loss on BCI Competition IV 2a.
     </td>
     <td width="50%" valign="top">
@@ -50,21 +50,21 @@ I combine a background in Computer Engineering (UPV) with a Master's Degree in A
   <tr>
     <td width="50%" valign="top">
       <h3>🤖 <a href="https://github.com/didi24003/Agentes-inteligentes">Intelligent Agents</a></h3>
-      Projects and experiments in intelligent agent systems.
+      Multi-agent systems and BDI agent coordination using AgentSpeak (.asl) and Python (PYGOMAS).
     </td>
     <td width="50%" valign="top">
       <h3>🔎 <a href="https://github.com/didi24003/SAR">Information Retrieval</a></h3>
-      Information storage and retrieval systems.
+      Document indexing, search engine implementation & efficient text retrieval in Python.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>👁️ <a href="https://github.com/didi24003/PER">Perception</a></h3>
-      Experiments related to computational perception.
+      Computer vision, pattern recognition & image classification experiments in Jupyter Notebook.
     </td>
     <td width="50%" valign="top">
       <h3>🧠 <a href="https://github.com/didi24003/Intelligent-Systems-">Intelligent Systems</a></h3>
-      Google Colab experiments on intelligent systems.
+      Machine Learning & neural network experiments developed in Google Colab.
     </td>
   </tr>
 </table>
