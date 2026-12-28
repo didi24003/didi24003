@@ -39,12 +39,12 @@ I combine a background in Computer Engineering (UPV) with a Master's Degree in A
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🖼️ <a href="https://github.com/didi24003/image-super-resolution-tflite">Image Super-Resolution</a></h3>
-      DIV2K (x4) super-resolution with PyTorch quantization (PTQ & QAT) and TFLite deployment.
+      <h3>🧠 <a href="https://github.com/didi24003/TFM_Neuro_Symbolic">Neuro-Symbolic EEG (TFM)</a></h3>
+      Neuro-symbolic learning for EEG/BCI using EEGNet, TorchEEG & logic loss on BCI Competition IV 2a.
     </td>
     <td width="50%" valign="top">
-      <h3>🎓 <a href="https://github.com/didi24003/NOMBRE-REPO-TFM">Master's Thesis (TFM)</a></h3>
-      Applied AI research project developed for the Master's in Artificial Intelligence (UPM).
+      <h3>🖼️ <a href="https://github.com/didi24003/image-super-resolution-tflite">Image Super-Resolution</a></h3>
+      DIV2K (x4) super-resolution with PyTorch quantization (PTQ & QAT) and TFLite deployment.
     </td>
   </tr>
   <tr>
