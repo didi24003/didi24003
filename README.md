@@ -39,22 +39,22 @@ I combine a background in Computer Engineering (UPV) with a Master's Degree in A
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚙️ <a href="https://github.com/didi24003/TOP">Optimization Techniques</a></h3>
-      Optimization methods and algorithmic approaches.
+      <h3>🖼️ <a href="https://github.com/didi24003/image-super-resolution-tflite">Image Super-Resolution</a></h3>
+      DIV2K (x4) super-resolution with PyTorch quantization (PTQ & QAT) and TFLite deployment.
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/didi24003/Agentes-inteligentes">Intelligent Agents</a></h3>
-      Projects and experiments in intelligent agent systems.
+      <h3>🎓 <a href="https://github.com/didi24003/NOMBRE-REPO-TFM">Master's Thesis (TFM)</a></h3>
+      Applied AI research project developed for the Master's in Artificial Intelligence (UPM).
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔎 <a href="https://github.com/didi24003/SAR">Information Retrieval</a></h3>
-      Information storage and retrieval systems.
+      <h3>🤖 <a href="https://github.com/didi24003/Agentes-inteligentes">Intelligent Agents</a></h3>
+      Projects and experiments in intelligent agent systems.
     </td>
     <td width="50%" valign="top">
-      <h3>🧮 <a href="https://github.com/didi24003/CMC">Computability & Complexity</a></h3>
-      Concepts and exercises in computation theory.
+      <h3>🔎 <a href="https://github.com/didi24003/SAR">Information Retrieval</a></h3>
+      Information storage and retrieval systems.
     </td>
   </tr>
   <tr>
