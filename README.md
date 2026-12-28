@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" /></a>
+  <a href="https://www.linkedin.com/in/diana-bach/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" /></a>
   <a href="https://github.com/didi24003"><img src="https://img.shields.io/badge/GitHub-Explore-181717?style=flat-square&logo=github" /></a>
 </p>
 
